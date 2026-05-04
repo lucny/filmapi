@@ -1,0 +1,3 @@
+-r nicegui/requirements.txt
+-r streamlit/requirements.txt
+uvicorn>=0.30.0

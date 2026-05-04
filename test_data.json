@@ -1,0 +1,191 @@
+{
+  "users": [
+    {
+      "nickname": "alice",
+      "password": "alice123",
+      "email": "alice@example.com",
+      "first_name": "Alice",
+      "last_name": "Wonderland",
+      "birth_date": "1990-04-01"
+    },
+    {
+      "nickname": "bob",
+      "password": "bob456",
+      "email": "bob@example.com",
+      "first_name": "Bob",
+      "last_name": "Builder",
+      "birth_date": "1985-07-12"
+    },
+    {
+      "nickname": "charlie",
+      "password": "charlie789",
+      "email": "charlie@example.com",
+      "first_name": "Charlie",
+      "last_name": "Brown",
+      "birth_date": "1992-10-30"
+    },
+    {
+      "nickname": "diana",
+      "password": "diana321",
+      "email": "diana@example.com",
+      "first_name": "Diana",
+      "last_name": "Prince",
+      "birth_date": "1988-05-25"
+    },
+    {
+      "nickname": "edward",
+      "password": "edward654",
+      "email": "edward@example.com",
+      "first_name": "Edward",
+      "last_name": "Scissorhands",
+      "birth_date": "1991-09-15"
+    }
+  ],
+  "films": [
+    {
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "genres": [
+        "Drama"
+      ]
+    },
+    {
+      "title": "The Godfather",
+      "year": 1972,
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "title": "The Dark Knight",
+      "year": 2008,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "genres": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "title": "Forrest Gump",
+      "year": 1994,
+      "genres": [
+        "Drama",
+        "Romance"
+      ]
+    },
+    {
+      "title": "Inception",
+      "year": 2010,
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ]
+    },
+    {
+      "title": "Fight Club",
+      "year": 1999,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
+      "title": "The Matrix",
+      "year": 1999,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "title": "The Lord of the Rings: The Return of the King",
+      "year": 2003,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ]
+    },
+    {
+      "title": "Interstellar",
+      "year": 2014,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ]
+    }
+  ],
+  "ratings": [
+    {
+      "user_nickname": "alice",
+      "score": 10,
+      "film_title": "The Shawshank Redemption"
+    },
+    {
+      "user_nickname": "bob",
+      "score": 9,
+      "film_title": "The Godfather"
+    },
+    {
+      "user_nickname": "charlie",
+      "score": 9.5,
+      "film_title": "The Dark Knight"
+    },
+    {
+      "user_nickname": "diana",
+      "score": 8,
+      "film_title": "Pulp Fiction"
+    },
+    {
+      "user_nickname": "edward",
+      "score": 9,
+      "film_title": "Forrest Gump"
+    },
+    {
+      "user_nickname": "alice",
+      "score": 9.2,
+      "film_title": "Inception"
+    },
+    {
+      "user_nickname": "bob",
+      "score": 8.5,
+      "film_title": "Fight Club"
+    },
+    {
+      "user_nickname": "charlie",
+      "score": 9.3,
+      "film_title": "The Matrix"
+    },
+    {
+      "user_nickname": "diana",
+      "score": 9.7,
+      "film_title": "The Lord of the Rings: The Return of the King"
+    },
+    {
+      "user_nickname": "edward",
+      "score": 9.4,
+      "film_title": "Interstellar"
+    },
+    {
+      "user_nickname": "alice",
+      "score": 9.1,
+      "film_title": "The Matrix"
+    },
+    {
+      "user_nickname": "bob",
+      "score": 9.6,
+      "film_title": "Interstellar"
+    }
+  ]
+}
